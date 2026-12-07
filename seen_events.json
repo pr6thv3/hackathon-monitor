@@ -1,4 +1,18 @@
 {
+  "e3e5b295a66edbfa41b0bb54b25e37689a7139475f6ced7451f48c888fb925dd": {
+    "title": "GNSS 4 for Space Applications in Africa (G4-SAA)",
+    "source": "dorahacks",
+    "source_type": "community",
+    "link": null,
+    "mode": "Virtual",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-07 21:11:04",
+    "fos_score": 2.4,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "",
+    "relevance_score": 5.2
+  },
   "199e2bdbb9eb6187a93ceb5d522af68b38cf731a61a6e2489a472818b3643166": {
     "title": "Twilio Voice AI Hackathon",
     "source": "devpost",
@@ -11,7 +25,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "✅",
     "why_relevant": "Build cutting-edge voice AI applications using Twilio Conversation Relay.",
-    "relevance_score": 8.5
+    "relevance_score": null
   },
   "2348c061446175778c4299781f1cb8ab20bd403d37b4451dddf55fe5efbba47d": {
     "title": "Build with AI - PICO Space Program",
@@ -25,7 +39,7 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "🔥",
     "why_relevant": "Massive prize pool and unique focus on spatial AI and XR hardware integration.",
-    "relevance_score": 8.0
+    "relevance_score": null
   },
   "38681c888dce32dff3bcecc03cb0950ec19e0598159908e47c5334a4c2e4cad5": {
     "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
@@ -39,7 +53,7 @@
     "easy_winning_potential": 7.5,
     "fos_verdict": "⚠️",
     "why_relevant": "Solid regional software development hackathon with cash prizes.",
-    "relevance_score": 5.5
+    "relevance_score": null
   },
   "13221aaaf12b727d3f838d77e9dabb3d27f0749585eba12f5572803f7444d957": {
     "title": "The Frontier",
@@ -53,7 +67,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Pre-placement interview challenge specifically for freshers in frontend development.",
-    "relevance_score": 1.0
+    "relevance_score": null
   },
   "52e4d2b1555e1500a0cb3216bdf1f6c10846272da9da8c5a8ad8b65a9627d43e": {
     "title": "EchoVerse 2026",
@@ -67,7 +81,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Minor software development and project management competition.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "fb6c51cb85b4df56be2b8cf0888ba9183a68e41c0b3a0ede485fe5a154a7a73b": {
     "title": "Interloop AI Hackathon",
@@ -81,7 +95,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Offers AI project experience and direct interview pipeline.",
-    "relevance_score": 8.5
+    "relevance_score": null
   },
   "285f890a1a9e332b2482b7df9d4ce1607db66e86af1a44fd6869387d723e082e": {
     "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
@@ -95,7 +109,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Focuses on 3D CAD which may align with niche interests but offers little career impact.",
-    "relevance_score": 6.5
+    "relevance_score": null
   },
   "f2b27efe2e75b1291c5f295abea77c62d77aa2400d2619ccb13071a68390838c": {
     "title": "BOTFOLIO: The Game Theory X Finance Competition",
@@ -109,7 +123,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "Relevant for finance‑oriented problem solvers but low tangible rewards.",
-    "relevance_score": 2.5
+    "relevance_score": null
   },
   "b53f8a206194a54039e6ce1052fbcfe794b3a443acb56de331c42b960b71ece9": {
     "title": "GENESIS 6",
@@ -123,7 +137,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Offers team‑building fun but minimal professional benefit.",
-    "relevance_score": 3.0
+    "relevance_score": null
   },
   "291660d45d00f403fb56396eaabe56be4889cfa1cb66d4458b477f12c919212d": {
     "title": "Java Coding Assessment 01-12-2026",
@@ -4893,342 +4907,6 @@
     "mode": "offline",
     "registration_deadline": "Sep 12, 2026",
     "date_first_seen": "2026-09-08T08:18:28.129684+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "846a27b5690c5fd337cb65cae0a4a3bf67c56ec79100e1e26b5e3c184b4b8bd6": {
-    "title": "CodeClash 1.0 – National Coding Competition",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "7 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269600+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "540c1c3a283be467cc5ad9e10e71cf10ebf44fd9427dec039558b4d02e8f2118": {
-    "title": "ZeroBreach 2.0 CTF 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "17 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269576+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "c61731a2c867c3d0c55d1b0a1d2c0ea3ba2b8cbc771a82c826bb659ddd499160": {
-    "title": "EIC VentureX: Idea To Impact Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "7 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269568+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "afbdaca34411acade90f350830077ddb7469ae951978755b6433fe37cb0778e6": {
-    "title": "DevHack 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "12 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269559+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "86cf375047c8027b6c5260f54ce5bcb4ad6d74a60d365140a9289e51f0a0512d": {
-    "title": "Seattle GiveCamp 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "13 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269551+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "6aa8a0df9d1114ac7ab11f73e677f1cb1089be8bd1f91b59f608490f1e379f4b": {
-    "title": "Hack Devengers 2.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "10 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269541+00:00",
-    "fos_score": 1.2,
-    "easy_winning_potential": 3.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is suitable only for absolute beginners looking for their first hackathon experience with minimal commitment, or for those who are part of the 'Devengers' community. Otherwise, it offers no significant value.",
-    "relevance_score": null
-  },
-  "bd48a3774bfffb9e6643b82a3d81f9084732cd96d8bd58ca3853457c06a3fd04": {
-    "title": "Hackwave 3.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "18 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269529+00:00",
-    "fos_score": 1.45,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "If you are a local student with strong AI/ML skills looking for a themed project to add to your portfolio, this could be a decent practice ground. Otherwise, the opportunity cost is too high.",
-    "relevance_score": null
-  },
-  "57fcf49247c69a8d3d8972fcf6d17fc521d6d231119d6d890f70f3c55ef0d75b": {
-    "title": "Convergence 2K26 Software Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "5 days left",
-    "date_first_seen": "2026-09-07T08:37:36.269491+00:00",
-    "fos_score": 1.4,
-    "easy_winning_potential": 4.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is primarily for students of the sponsoring institution or local participants seeking basic hackathon experience. For experienced builders, it offers minimal upside.",
-    "relevance_score": null
-  },
-  "60252ac003816f996eabec916f7d24b832be7e2e8fa4538c5c81dc96206c7c05": {
-    "title": "Build with bharat 4.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "25 days left",
-    "date_first_seen": "2026-09-06T15:38:32.306781+00:00",
-    "fos_score": 1.3,
-    "easy_winning_potential": 3.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is for individuals interested in local community building or specific Indian-centric problem-solving through Codeverse. For builders seeking significant career, startup, or prize opportunities, this event offers very little.",
-    "relevance_score": null
-  },
-  "554efc075496f9475c43a25869c78255249e984bba6f41a9c33548852ca98993": {
-    "title": "Singularity Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "23 days left",
-    "date_first_seen": "2026-09-06T15:38:32.306772+00:00",
-    "fos_score": 1.3,
-    "easy_winning_potential": 4.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is suitable only for students at AJIET or nearby institutions looking for a basic hackathon experience. It offers no significant opportunities for career advancement, startup funding, or substantial prizes for external builders.",
-    "relevance_score": null
-  },
-  "9e0332acf378cc627558bac18ccc7991b282e9c90a60508be02b6b37704ddf5f": {
-    "title": "Secura",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "17 days left",
-    "date_first_seen": "2026-09-06T15:38:32.306760+00:00",
-    "fos_score": 1.7,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "If you are a student with strong cybersecurity or privacy tech skills and want to showcase them in an individual setting, this event offers a focused platform. However, don't expect significant prizes or industry connections.",
-    "relevance_score": null
-  },
-  "723d22a14d3750edc434d647fa2e3d4d8dbaa6945f729a4d3db0ea8d498db299": {
-    "title": "Data Quest 3.0 Prelims",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "13 days left",
-    "date_first_seen": "2026-09-06T15:38:32.306725+00:00",
-    "fos_score": 1.7,
-    "easy_winning_potential": 3.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is primarily for students at VIT Chennai looking for a local hackathon experience. For a builder seeking significant career, startup, or prize opportunities, this event offers very little.",
-    "relevance_score": null
-  },
-  "87135bde062d440134cc41b801151c33a5fc0d90d38051abc8d976623b83ce86": {
-    "title": "Fund My Crazy (Google Gemini)",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-06T08:04:46.776908+00:00",
-    "fos_score": 9.4,
-    "easy_winning_potential": 8.0,
-    "fos_verdict": "🔥",
-    "why_relevant": "This is an elite, must-apply event for any builder interested in AI and Google's ecosystem. Sponsored by Google and focused on Gemini, it offers unparalleled Founder Opportunity Score through top-tier sponsors, high hiring/startup potential, and excellent networking. The specific technical focus on Gemini also provides a clear path to stand out for dedicated builders.",
-    "relevance_score": null
-  },
-  "670501b982d500d9e4f967f5c9756d5b961bec6a527476cef45438ccfbaf96a7": {
-    "title": "From Data Engineer to Data Leader: Building High-Impact Careers in the AI Era",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-06T08:04:46.776899+00:00",
-    "fos_score": 1.0,
-    "easy_winning_potential": 1.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This is a workshop, not a hackathon, and therefore falls outside the scope of hackathon opportunity evaluation. It offers no Founder Opportunity Score as a competitive event.",
-    "relevance_score": null
-  },
-  "45065ea07a845c1fa8c54cb11b18883b8a0393abb8f7254abbe56a2347b924c0": {
-    "title": "HackIndore 4.0 – 24‑Hour National Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "11 days left",
-    "date_first_seen": "2026-09-06T08:04:46.776886+00:00",
-    "fos_score": 1.75,
-    "easy_winning_potential": 5.5,
-    "fos_verdict": "❌",
-    "why_relevant": "This national hackathon, despite its scope, offers a very low Founder Opportunity Score due to weak sponsors, no prize pool, and limited career/startup upside. It's not recommended for builders seeking significant professional growth.",
-    "relevance_score": null
-  },
-  "b099915be4c4eff477b61ff138d31abd9a6ca1a7b1a578f6d7643f7990aa954c": {
-    "title": "InternHill Code Sprint",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "12 days left",
-    "date_first_seen": "2026-09-06T08:04:46.776874+00:00",
-    "fos_score": 2.15,
-    "easy_winning_potential": 4.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event offers a very low Founder Opportunity Score due to weak sponsors, no prize pool, and likely high competition from low-quality entries. It's not recommended for builders seeking significant career or startup opportunities.",
-    "relevance_score": null
-  },
-  "49d15ea08bfa206a99dfdb9d76e7bae21b987318366665f927fea47d787d9dec": {
-    "title": "Udbhav'26 – Idea. Build. Pitch.",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "13 days left",
-    "date_first_seen": "2026-09-06T08:04:46.776863+00:00",
-    "fos_score": 2.4,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This college-sponsored hackathon offers a low Founder Opportunity Score. While it includes a 'pitch' component that can be good for skill development, the overall impact on career or startup growth is minimal due to weak sponsors and limited prizes.",
-    "relevance_score": null
-  },
-  "d687f2cd10881eb144b8c76eb3f62ea72fd1e3e1824e437519c1d200d2ba4632": {
-    "title": "Argonyx‘26",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "11 days left",
-    "date_first_seen": "2026-09-06T08:04:46.776845+00:00",
-    "fos_score": 1.65,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is a local university hackathon with no stated prize pool and minimal external relevance. The Founder Opportunity Score is very low across all metrics, making it an inefficient use of a builder's time for career or startup growth.",
-    "relevance_score": null
-  },
-  "bdb4b374aec891985d2ce9873010168803a4ed5e27c1515807016a0a8c935516": {
-    "title": "Code Clash",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "18 days left",
-    "date_first_seen": "2026-09-06T08:04:46.776798+00:00",
-    "fos_score": 1.8,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "This event is a local university hackathon with minimal external industry relevance. It offers very low Founder Opportunity Score due to weak sponsors, negligible hiring/startup potential, and a small prize pool. It's not recommended for builders seeking significant career advancement or startup opportunities.",
-    "relevance_score": null
-  },
-  "f7146dc3ee42b0beaa8a709c8f97f6ad30befcd6b9dcc22e15ff623a0254fefc": {
-    "title": "Hack The Future 3.0 – National Hackathon | Tula’s University",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "Sep 14, 2026",
-    "date_first_seen": "2026-09-05T15:26:58.249848+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "0ff88f5d914d77f183c796ec17def7975aafffbdb3eac757cfca2767102a1bc9": {
-    "title": "IndustrySolve Idea-Thon & Product-a-Thon 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "Sep 9, 2026",
-    "date_first_seen": "2026-09-05T15:26:58.249831+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "76bd23e5bae4d78d29280eb16702124cf24616c27fa8b339408ccfd40eb20e93": {
-    "title": "Sensora 2.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "Sep 13, 2026",
-    "date_first_seen": "2026-09-05T15:26:58.249821+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "af40ebda3c56af393eedd377f9a3336a4be5a4b6e2485878885d25d8574e080f": {
-    "title": "Zinnovatio 4.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": "Sep 18, 2026",
-    "date_first_seen": "2026-09-05T15:26:58.249808+00:00",
-    "fos_score": 5.0,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Fallback scored event.",
-    "relevance_score": null
-  },
-  "97f037ff8590b0214ad879926664578ff0d1143f3c26f3c404c5ea8a3d925bf5": {
-    "title": "OpenCV AI Competition 2026, powered by AWS",
-    "source": "devpost",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": "about 2 months left",
-    "date_first_seen": "2026-09-05T15:26:58.249770+00:00",
     "fos_score": 5.0,
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
