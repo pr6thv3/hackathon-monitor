@@ -1,8 +1,120 @@
 {
+  "b8fc1cb63d5c1b4b6779ff3461703ef4fbbbb9721b3b5e4ba04e4f2c97c1c981": {
+    "title": "Cosmo Hacks 2026",
+    "source": "devpost",
+    "source_type": "global_platform",
+    "link": "https://cosmohacks.devpost.com/",
+    "mode": "Online",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 2.55,
+    "easy_winning_potential": 7.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Niche educational hackathon with low prize pool and no major sponsors. Suitable for beginners but low value for experienced builders.",
+    "relevance_score": 5.0
+  },
+  "9c6e8c9142280dd630f748a8d6f3183728a8f71ef65117d3a30feaaae7f1cb11": {
+    "title": "The Ultimate Solution Challenge 2023",
+    "source": "devfolio",
+    "source_type": "global_platform",
+    "link": "https://ultimate-solution-challenge-2023.devfolio.co",
+    "mode": null,
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 5.05,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "⚠️",
+    "why_relevant": "Google-aligned SDG challenge. Good for social impact portfolio but lacks specific high-value incentives in the provided data.",
+    "relevance_score": 4.5
+  },
+  "b7208a961fcbbb5a59db987f2e2c08ab62fbc6e5e7be7a46de291acc7c0e69a1": {
+    "title": "JAMHacks 10",
+    "source": "mlh",
+    "source_type": "community",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 3.35,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "MLH‑backed hackathon with prior winning projects, offering networking and hiring visibility.",
+    "relevance_score": 4.0
+  },
+  "b6a437f10a2cc76ec6934b66f3962ae5d722ce564976539e52e4f1e784175eed": {
+    "title": "HackIt",
+    "source": "mlh",
+    "source_type": "community",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 2.0,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "General hackathon with limited sponsor and prize support.",
+    "relevance_score": 4.0
+  },
+  "cff28935ec93772713cb3ada4a3276276778530d927dadf934ef3f2713fa6204": {
+    "title": "MasseyHacks",
+    "source": "mlh",
+    "source_type": "community",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 2.0,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Regional hackathon with minimal exposure.",
+    "relevance_score": 4.0
+  },
+  "9adb888d7250a47881d5aa9bd32a2d856c3b37ecab1e0754546ddbb4cdacfa22": {
+    "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+    "source": "hackerearth",
+    "source_type": "global_platform",
+    "link": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+    "mode": null,
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 6.5,
+    "easy_winning_potential": 4.5,
+    "fos_verdict": "⚠️",
+    "why_relevant": "High hiring potential with a top tech company; strong career upside.",
+    "relevance_score": 6.0
+  },
+  "5ff3fe7648379a954f4032b26519c76add236d14e1af30d89227b0e2f8b47a56": {
+    "title": "HackRift",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 2.4,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Limited relevance due to low sponsor prestige and negligible career upside.",
+    "relevance_score": 4.0
+  },
+  "bbfef178b6d64f38dda307efa0f70cc46b98af5b1508e4567118222bde347374": {
+    "title": "VisionPsy Hackathon: Build Agents That See",
+    "source": "dorahacks",
+    "source_type": "community",
+    "link": null,
+    "mode": "Virtual",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-21 17:27:01",
+    "fos_score": 2.85,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Prize is modest and sponsor lacks industry clout, offering limited career leverage.",
+    "relevance_score": 9.0
+  },
   "313fd6a244ba4fe2f8cb5465828d2267db33a0b9feca50b2033c8da28f248837": {
     "title": "HackPrix Season 3",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -11,12 +123,12 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "✅",
     "why_relevant": "An active MLH community hackathon featuring solid project traction and practical technical tracks.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "54c41bdde7639eae205dfb3e67e6562f219e0b82e07acd9c3c4df242e398503a": {
     "title": "Global Hack Week: Hacking for Good",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "online",
     "registration_deadline": null,
@@ -25,12 +137,12 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "✅",
     "why_relevant": "A premier virtual MLH week-long event packed with technical workshops and social good challenges.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "1e2e5e63b18e8ee1a850414858f995ab71ce46c22fb30ee592764fb4a54c96a2": {
     "title": "Hack4Her",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -39,12 +151,12 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "✅",
     "why_relevant": "A mission-oriented hackathon targeting practical AI and security solutions with strong industry backing.",
-    "relevance_score": 4.5
+    "relevance_score": null
   },
   "055617a907470dc2d4e3d23100bc6093527b81cd180e0f32aa1980272113f021": {
     "title": "MPC Hacks",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -53,12 +165,12 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "✅",
     "why_relevant": "A rigorous technical hackathon focused on specialized AI and deterministic verification systems.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "4779a28aa27dc80b8ddf942b93e27f9a37fae66ebfd0aa19b195f5ae93dd29c0": {
     "title": "Quackhacks 3",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -67,12 +179,12 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "✅",
     "why_relevant": "A vibrant university MLH hackathon encouraging creative hardware and software innovation.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "dc5df06031ad5083dc7571a14bb96c66324c70e1ab40132b3e58aadc6a7a4e93": {
     "title": "HackHCC",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -81,12 +193,12 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "Small-scale local hackathon with low barrier to entry but limited prestige and sponsor backing.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "5640c0a79a16c3c831368e877da178ba41c12827b4618142e17bbbfbd985b48b": {
     "title": "DesignVerse",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -95,12 +207,12 @@
     "easy_winning_potential": 8.0,
     "fos_verdict": "❌",
     "why_relevant": "Lacks technical depth, sponsors, and career relevance for general software builders.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "4b9c9302f723c2ea6ba067871e504f1d5a9f432abf2a1e71da8402650c32c72d": {
     "title": "Midnight Hackathon",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "online",
     "registration_deadline": null,
@@ -109,12 +221,12 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Global online hackathon with niche technical tracks (ZK, Privacy) suitable for specialized builders.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "ee5d59af6d9b118a387cb351638a2a720df38962af55ecc222f614e7f7725cc2": {
     "title": "INTERHACK BCN",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": null,
     "registration_deadline": null,
@@ -123,12 +235,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "323cf61810971b19749764b66662f0a93b7470b70ded58d73f18a173a410ccf2": {
     "title": "HackDavis 2026 Hackathon",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": null,
     "registration_deadline": null,
@@ -137,12 +249,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "85c56234069392b3c30dbff7db5e4734ac9f6256a4935e03c2231a86c465cda7": {
     "title": "NMIT Hacks",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": null,
     "registration_deadline": null,
@@ -151,12 +263,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "b1a29c2af74aae4cb39e29e7478b8ae126e103d7d7cb3b278a0c605e606b2355": {
     "title": "Global Hack Week: GenAI",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": null,
     "registration_deadline": null,
@@ -165,12 +277,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 8.5
+    "relevance_score": null
   },
   "b8263a3767a02ff70791cf7f78af2b7640e62a20b35fa0c018e5f2b78f8d5d4b": {
     "title": "ConHacks 2026",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": null,
     "registration_deadline": null,
@@ -179,12 +291,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "baedd3831df639fadd00a97d05a1a7ed4a405b6066f9ce1472342086096b379f": {
     "title": "Hack Arizona",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -193,12 +305,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "458dd4bbc878e48adf151e0e7da9d90fa9118f6b41a02894df08af441cb23c22": {
     "title": "BroncoHacks 2026",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -207,12 +319,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "122ee3a7aa67fadb5b77c673dd38d420c1b1062e113b9b80acab1eeeb4b21832": {
     "title": "UHackThis",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -221,12 +333,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "a6e3413d0246949050b9e00fb8753d90723bede92bae813648f58e899794e7cc": {
     "title": "Hackabull VII",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -235,12 +347,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "24f50fc33e58f77c40404e56478802478aad84ee9f4ac64359727b724cb0450a": {
     "title": "BearHacks 2026",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -249,12 +361,12 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "dc4bdb5c8495caaa70a4253d6553accd8c1c228e85d53197f57da290bc4ca400": {
     "title": "Hacktech",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -263,12 +375,12 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Provides hands‑on experience and community exposure.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "0a289602004bd8a4559c3862962820e423d6f3a4a698a24592644afea9d3d58a": {
     "title": "LA Hacks",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -277,7 +389,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Offers practical project experience and networking.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "52a8f4fa7959b390c1159b6c367fdeed7039b09af60813736cc1679738d11b53": {
     "title": "Lines Of Code 3.0",
@@ -291,7 +403,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "None significant beyond generic hackathon experience.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "0c3420905f95280c2f0ca4577c4113800e6cd5c7e836085d8d0f73bf4097f74b": {
     "title": "Crescendo Hackathon 2k22",
@@ -305,7 +417,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "Primarily campus‑centric with limited broader impact.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "ae5167b8f08a1b3e3dad0c970043bff4c2a0f8cf004f584c5edf2d246b237d21": {
     "title": "Developer-2-Developer",
@@ -319,7 +431,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Ideal for newcomers seeking first hackathon experience.",
-    "relevance_score": 6.0
+    "relevance_score": null
   },
   "92f8c240e9d670f1e2831d4f944daf24f7e5d06c68d4fe4cc0e5304a3bef108d": {
     "title": "Prometeo'23 Blockchain Hackathon",
@@ -333,7 +445,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "47c8482b8daea9b9e648f16fc428625a676c78e199960cd8e5b8fd733f647263": {
     "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
@@ -347,7 +459,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 8.0
+    "relevance_score": null
   },
   "ee33b929fc68bcc0085bd96f2b19c2b5ee4fa59b3f9281d308ccdb889d3746aa": {
     "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
@@ -361,7 +473,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 9.5
+    "relevance_score": null
   },
   "84faeb6579ba43b0bfd207f2bbe05e983123e59e65e7cfe190219593bb1cf89d": {
     "title": "Nirmaan '27",
@@ -375,7 +487,7 @@
     "easy_winning_potential": 3.5,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "3002481b55f47e4f14fe3fe4361d7bfb59adf962c00d886ee1bfc0bea763974b": {
     "title": "AI-Agentathon",
@@ -389,7 +501,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 9.0
+    "relevance_score": null
   },
   "da0e0738525737b239e57465ae5604728227de7b06a31f8044ae14d4355b2fa6": {
     "title": "HackBeyondBorders Hackathon",
@@ -403,12 +515,12 @@
     "easy_winning_potential": 3.5,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "80b84452db41bb812f098aa86c4bb167a306b54f1ae576d7604d27bb287cb977": {
     "title": "LNMHacks 9.0",
     "source": "dorahacks",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "Offline",
     "registration_deadline": null,
@@ -417,12 +529,12 @@
     "easy_winning_potential": 5.5,
     "fos_verdict": "⚠️",
     "why_relevant": "Strong prize and interdisciplinary focus align with AI and blockchain interests.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "bd871e6a2cde5ee4f86a7a50367feb82f70b089efa9ffa8b9a50f9d666cd5618": {
     "title": "AlgoBharat Regional Hackathons",
     "source": "dorahacks",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "Virtual",
     "registration_deadline": null,
@@ -431,7 +543,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Leverages Algorand ecosystem, aligning with interest in blockchain and AI commerce.",
-    "relevance_score": 6.0
+    "relevance_score": null
   },
   "5fcea71e413831877f05fed20e8c03ac001df464363a618e0b0829e0aa8c2bf7": {
     "title": "Bytex Open-Source Trading Engine Hackathon",
@@ -3089,174 +3201,6 @@
     "date_first_seen": "2026-09-24 13:02:33",
     "fos_score": 2.8,
     "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "",
-    "relevance_score": null
-  },
-  "f8f798aadf71145796cf099aee2a31baede1d1857b5f66f13cc9f3e4b66c0c4c": {
-    "title": "Build Week",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://buildweek.devfolio.co",
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 3.95,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "A web3/blockchain focused hackathon by BITS Blockchain Club, offering peer networking in the web3 space.",
-    "relevance_score": null
-  },
-  "24bde2a9d60fd6557179ecc88efbcfe2e5c963f733d356e7e301658174802beb": {
-    "title": "HackUnicorn",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://hackunicorn-1.devfolio.co",
-    "mode": "hybrid",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 1.3,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "A general innovation hackathon, but lacks specific details or sponsors.",
-    "relevance_score": null
-  },
-  "47055d07bd396ba150de6c8ffb29cfea872b4fa0c3c832b43da9cef10337ce47": {
-    "title": "Hack For Inclusion'21",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://h4i.devfolio.co",
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 1.4,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "An inclusive hackathon for women and non-binary individuals, promoting diversity in tech.",
-    "relevance_score": null
-  },
-  "dcfb769de75b1716c9a993613757d605c8134378523164cc971ececb9f9f84e5": {
-    "title": "HackOwasp 3.0",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://hackowasp-3.devfolio.co",
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 3.9,
-    "easy_winning_potential": 7.0,
-    "fos_verdict": "❌",
-    "why_relevant": "A cybersecurity hackathon by an OWASP student chapter, good for niche skill development and community.",
-    "relevance_score": null
-  },
-  "60268b01295c87ea2aa2e918912be57db9a356fe700c667061ede6a803d88edb": {
-    "title": "RRR-A Game Jam",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.4,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Academic game jam with limited founder upside",
-    "relevance_score": null
-  },
-  "7fa63db54cc4135cedc673dac2363056225f3af9a287c0718ee225b38a939271": {
-    "title": "Amazon Selling Partner API Integration Challenge",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.4,
-    "easy_winning_potential": 5.5,
-    "fos_verdict": "❌",
-    "why_relevant": "API integration focus but low sponsor prestige",
-    "relevance_score": null
-  },
-  "c1a590ce3f19cc40783858518becec82bfac177baa540851cd52f4b539a36b81": {
-    "title": "Hackyard Build 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 4.9,
-    "easy_winning_potential": 6.5,
-    "fos_verdict": "❌",
-    "why_relevant": "Good for software practice but low prize and hiring signals",
-    "relevance_score": null
-  },
-  "a21bdb2bf2652771c1bf204f1f75ca800b152acb928c16738127daa16ac9955d": {
-    "title": "Spectrona Hackathon 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.4,
-    "easy_winning_potential": 5.5,
-    "fos_verdict": "❌",
-    "why_relevant": "Forensic science focus, low founder relevance",
-    "relevance_score": null
-  },
-  "cb18ad83821c6cfce60d9dfa8a31fa9948ade1bbac051e13b0e0a1be57f96a74": {
-    "title": "Technorazz 2026",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.4,
-    "easy_winning_potential": 5.5,
-    "fos_verdict": "❌",
-    "why_relevant": "Regional university event with limited external impact",
-    "relevance_score": null
-  },
-  "38f809d690fe04e973ea6b3e10dd56d6ad63758e69552336bf56eeed5ecd3d51": {
-    "title": "Junior Drone Race",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.15,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "",
-    "relevance_score": null
-  },
-  "7fc10345a765cd37dd08fb35bfd9d280c49af10d4dd0f0f27a01aa3f88f2d858": {
-    "title": "Junior Robo Sumo",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.15,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "❌",
-    "why_relevant": "",
-    "relevance_score": null
-  },
-  "a92335c35fd6b831839641e19e6d7d43abe46d7230d74c9ac829a1e288aa4a1d": {
-    "title": "Junior Ideathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-21 14:43:27",
-    "fos_score": 2.15,
-    "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "",
     "relevance_score": null
