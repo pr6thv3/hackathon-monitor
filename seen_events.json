@@ -1,8 +1,246 @@
 {
+  "24bde2a9d60fd6557179ecc88efbcfe2e5c963f733d356e7e301658174802beb": {
+    "title": "HackUnicorn",
+    "source": "devfolio",
+    "source_type": "global_platform",
+    "link": "https://hackunicorn-1.devfolio.co",
+    "mode": "online",
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 2.0,
+    "easy_winning_potential": 3.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Limited sponsor and prize support.",
+    "relevance_score": 5.0
+  },
+  "47055d07bd396ba150de6c8ffb29cfea872b4fa0c3c832b43da9cef10337ce47": {
+    "title": "Hack For Inclusion'21",
+    "source": "devfolio",
+    "source_type": "global_platform",
+    "link": "https://h4i.devfolio.co",
+    "mode": null,
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 1.0,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Primarily diversity-focused with minimal sponsor backing.",
+    "relevance_score": 4.0
+  },
+  "dcfb769de75b1716c9a993613757d605c8134378523164cc971ececb9f9f84e5": {
+    "title": "HackOwasp 3.0",
+    "source": "devfolio",
+    "source_type": "global_platform",
+    "link": "https://hackowasp-3.devfolio.co",
+    "mode": null,
+    "registration_deadline": null,
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.25,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Good for security learning but low overall opportunity score.",
+    "relevance_score": 3.0
+  },
+  "3bfdefef3a55caac44c83a24defa8b54a14fc2d87593e7918c18b95e9e1132cc": {
+    "title": "Ignition: online project competition, January 2027",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "22 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.15,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Sponsor and prize are modest; limited hiring or startup pathways.",
+    "relevance_score": 6.0
+  },
+  "9809ad031e0b1859b9ad2b8812d4abb0002f5365bd15e0f30c15caa71db88ae7": {
+    "title": "Hack Your Path 8.0",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "17 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.05,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Campus‑centric event with modest sponsor and prize value.",
+    "relevance_score": 5.0
+  },
+  "20ed010d03a76e12f7afc8f81a0ca519b49b3749fb9772cfdb0016b9711303b2": {
+    "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "15 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.25,
+    "easy_winning_potential": 6.0,
+    "fos_verdict": "❌",
+    "why_relevant": "AI‑centric sprint aligns with builders interested in autonomous systems and offers decent networking.",
+    "relevance_score": 9.0
+  },
+  "19688385316a793de458f25d053436103240ad0277b67cbf5eb4ff032ec3d95e": {
+    "title": "The Flutter Protocol",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "16 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.8,
+    "easy_winning_potential": 6.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Good hands‑on Flutter experience with a physical hackathon setting.",
+    "relevance_score": 4.0
+  },
+  "f05d7585157cbd7f05c2c2b143b2261e70d88e12b77637c549c851221cf356d8": {
+    "title": "Punehacks",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "11 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.4,
+    "easy_winning_potential": 5.5,
+    "fos_verdict": "❌",
+    "why_relevant": "Provides a basic hackathon experience but low strategic value.",
+    "relevance_score": 5.0
+  },
+  "7b5099694ef877854401d9859d4a1d09ef5d9a38e93e226633f360c9a6db832d": {
+    "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "16 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 5.8,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "⚠️",
+    "why_relevant": "Combines marketing strategy with tech exposure; offers tangible career benefits.",
+    "relevance_score": 3.0
+  },
+  "b0528b7b891840af260e087b9920c478cb9e534ca06666c652aeb76185a255a8": {
+    "title": "Synapverse Hackathon – 2nd Global AI Summit 2027",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "22 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 4.0,
+    "easy_winning_potential": 5.5,
+    "fos_verdict": "❌",
+    "why_relevant": "Good for AI practice but low hiring impact.",
+    "relevance_score": 8.5
+  },
+  "86f568e687d31ccc4180fc71ee5c3ab26b14bcbd72075afd88c3ae87c87c3b0a": {
+    "title": "Invest-Thon 2027 | Hackathon by Zetheta",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "16 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 4.6,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Low sponsor profile and limited startup exposure reduce overall value.",
+    "relevance_score": 3.0
+  },
+  "9cc5127254c2d28bedabba2c22047b5c100eaf70913f8c7124af9ca1dc3f09a0": {
+    "title": "HACKAXIOS 2K27",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "1 month left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.65,
+    "easy_winning_potential": 4.5,
+    "fos_verdict": "❌",
+    "why_relevant": "Limited career upside and modest prize.",
+    "relevance_score": 4.5
+  },
+  "e8330e006e2dc90b7d85615acc5b90911e291fc45f598b24b50a9f2408843ccd": {
+    "title": "Espresso - 100 Day DSA Challenge",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "3 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 2.8,
+    "easy_winning_potential": 5.5,
+    "fos_verdict": "❌",
+    "why_relevant": "Focuses on DSA practice; limited professional benefit.",
+    "relevance_score": 6.5
+  },
+  "76462d18b08650e7b4c80975f389836e5353155a1b906f897d0cccf8564d407f": {
+    "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "16 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 4.6,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Low sponsor prestige and limited startup pathways.",
+    "relevance_score": 3.0
+  },
+  "9a002f4b33b62e597fc0386e14534df64bdc29caf0e1e887a7693a52044b3345": {
+    "title": "HealthTech 2027 | Hackathon by Zetheta",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "online",
+    "registration_deadline": "16 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 4.6,
+    "easy_winning_potential": 5.0,
+    "fos_verdict": "❌",
+    "why_relevant": "Low sponsor and startup exposure despite health‑tech theme.",
+    "relevance_score": 5.0
+  },
+  "5140458c1a56eae5fc41fb82b386dab9c5fee28eacb38e03202726647d4f5862": {
+    "title": "Execute Hackathon",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "22 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 3.5,
+    "easy_winning_potential": 3.0,
+    "fos_verdict": "❌",
+    "why_relevant": "",
+    "relevance_score": 5.0
+  },
+  "3da569c65125801fbf0c270962b484ead7c2020d15e1926a5d4b51396f6c1a8f": {
+    "title": "DRONICS - Drone Hackathon",
+    "source": "unstop",
+    "source_type": "global_platform",
+    "link": null,
+    "mode": "offline",
+    "registration_deadline": "28 days left",
+    "date_first_seen": "2026-12-28 18:24:35",
+    "fos_score": 4.2,
+    "easy_winning_potential": 4.0,
+    "fos_verdict": "❌",
+    "why_relevant": "",
+    "relevance_score": 8.0
+  },
   "b30438d5bb1a935929bca5382f2a859611d9b0b669a693ae48e91ce02f71e116": {
     "title": "KeanUHackThis",
     "source": "mlh",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "in-person",
     "registration_deadline": null,
@@ -11,7 +249,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "⚠️",
     "why_relevant": "A local collegiate hackathon great for hands-on prototyping.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "4dd77226cbd012baf51782cd89ede202bdb8a4be500ed1a45e5ebb21a2e3ed78": {
     "title": "ForgeHacks December 2026",
@@ -25,7 +263,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Generous prize pool with a strong focus on AI and social impact.",
-    "relevance_score": 6.5
+    "relevance_score": null
   },
   "3226bea1a850500b100dd53e5cec14df8f951e3b5a7a0590fc601825f26530ae": {
     "title": "Nebius AI Builder Hackathon",
@@ -39,7 +277,7 @@
     "easy_winning_potential": 5.5,
     "fos_verdict": "✅",
     "why_relevant": "Top-tier AI infrastructure sponsor, significant duration, and large prize pool.",
-    "relevance_score": 9.0
+    "relevance_score": null
   },
   "da7284d536574eddb3de8cec5347d5cb4ba468bc325c8d8d06bae9f2ddd09ae1": {
     "title": "GenHacks",
@@ -53,7 +291,7 @@
     "easy_winning_potential": 7.5,
     "fos_verdict": "❌",
     "why_relevant": "A beginner-friendly online event focused on IoT and AI prototypes.",
-    "relevance_score": 5.5
+    "relevance_score": null
   },
   "83beb10d53e7ac4f12c872035b23ca83b8314df9113aebe439f2c7278c7248dd": {
     "title": "SLAY HACKS",
@@ -67,7 +305,7 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "⚠️",
     "why_relevant": "Solid online hackathon with an accessible prize pool and AI focus.",
-    "relevance_score": 5.5
+    "relevance_score": null
   },
   "078ee123d7cdec47129c1ef6ffc708cb17f5fb10034e7661be7b8ccbd6d952ba": {
     "title": "Zyrelyx Global AI Hackathon",
@@ -81,7 +319,7 @@
     "easy_winning_potential": 6.5,
     "fos_verdict": "✅",
     "why_relevant": "Build cutting-edge multi-agent AI applications with a substantial $15k prize pool.",
-    "relevance_score": 8.5
+    "relevance_score": null
   },
   "a95bcc3cb4e5e7c6d64b863dcaaf3ae981729c25b97fa52027f72ccca457cf72": {
     "title": "Code for Humanity",
@@ -95,7 +333,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "Build education and accessibility tools with an extended timeline.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "5f6970ef92d907e779b7f55cb6f4b6cfb3fa05f4d772033b24cc6f241fd1279c": {
     "title": "Syntax Hacks 2026",
@@ -109,7 +347,7 @@
     "easy_winning_potential": 7.5,
     "fos_verdict": "❌",
     "why_relevant": "Open-ended student hackathon with no cash prize.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "f0384fa3d39d19ac4a6f9045adf08c2c7ff3298f360466b23f586711523d27f6": {
     "title": "HackTheFashion Global'26",
@@ -123,7 +361,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Build AR/AI fashion tech integrations with Clothsy API and Gemini models.",
-    "relevance_score": 3.5
+    "relevance_score": null
   },
   "db868a9dcd88f468b96479fd70d3d0d680fdea0549ccde1f3cb49973276dde4c": {
     "title": "ConstructEd 2026",
@@ -137,7 +375,7 @@
     "easy_winning_potential": 6.8,
     "fos_verdict": "⚠️",
     "why_relevant": "Build adversarial reasoning and educational misconception checkers.",
-    "relevance_score": 4.5
+    "relevance_score": null
   },
   "71196368a7061d360be4eb1db3768d110ca2ab86e7d048f9c9975d9e8062a881": {
     "title": "Teens in AI Global Challenge 2027",
@@ -151,7 +389,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "❌",
     "why_relevant": "Targeted at teens; limited relevance for experienced developers.",
-    "relevance_score": 7.5
+    "relevance_score": null
   },
   "60db6bac199c4c2bbcb4e5cae0ccaaab9f439e6aef7c15c7e61494dc88e9bed4": {
     "title": "FORGE 2027",
@@ -165,7 +403,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "No clear benefits for skill growth or career advancement.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "a4ee03f68a3589c7fbdd3bbedf57c799d4ce83ddd199e11cdd5cebbec4def81a": {
     "title": "Developer Specialist (Front-End)",
@@ -179,7 +417,7 @@
     "easy_winning_potential": 5.5,
     "fos_verdict": "⚠️",
     "why_relevant": "Direct exposure to Google hiring pipeline and front‑end skill showcase.",
-    "relevance_score": 2.5
+    "relevance_score": null
   },
   "f8f798aadf71145796cf099aee2a31baede1d1857b5f66f13cc9f3e4b66c0c4c": {
     "title": "Build Week",
@@ -193,12 +431,12 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Relevant only for blockchain interest; limited broader impact.",
-    "relevance_score": 4.0
+    "relevance_score": null
   },
   "5de566aa1997882886b0c8606ad3c4f567c8db073f04e207537b5e5c37ace941": {
     "title": "Solieum - Solana Layer2 Testnet Builder Bounty",
     "source": "dorahacks",
-    "source_type": "community",
+    "source_type": "global_platform",
     "link": null,
     "mode": "Virtual",
     "registration_deadline": null,
@@ -207,7 +445,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Good for developers seeking Solana experience.",
-    "relevance_score": 3.0
+    "relevance_score": null
   },
   "716af59b6e47cd329240df3e577d3534ba1050ddfa0afa98bf165e0725510ef1": {
     "title": "Ti Forge 2.0",
@@ -221,7 +459,7 @@
     "easy_winning_potential": 3.5,
     "fos_verdict": "❌",
     "why_relevant": "Relevant for engineering students seeking campus recognition.",
-    "relevance_score": 6.0
+    "relevance_score": null
   },
   "1b00ff7f2c512bc37f82464dd7f7bd272a5bcd5c49830971cc84e92fca2e1ee2": {
     "title": "Technocrats Innovation Challenge 2k27",
@@ -235,7 +473,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "Good for building a proof‑of‑concept project.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "69fd2d0e3e73986cf6624172f715495dd5c2d8adca020d10b8d36f83f35402b0": {
     "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
@@ -249,7 +487,7 @@
     "easy_winning_potential": 5.5,
     "fos_verdict": "❌",
     "why_relevant": "Ideal for building a data‑science portfolio piece.",
-    "relevance_score": 7.0
+    "relevance_score": null
   },
   "a7be3054b9140fd2fb210a697c3c7038ecc4bd9221c139376cf8c392656804a4": {
     "title": "Blinkpals AI Hackathon",
@@ -263,7 +501,7 @@
     "easy_winning_potential": 3.5,
     "fos_verdict": "❌",
     "why_relevant": "Good for AI enthusiasts seeking project experience.",
-    "relevance_score": 8.0
+    "relevance_score": null
   },
   "4fb73aad27f513014769228c5b5d1128ba7d45304337cc03c2826ad87b9bc17c": {
     "title": "Beyond Tomorrow Summit Chapter 2",
@@ -277,7 +515,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Low sponsor reputation and minimal prize make this event low‑impact for career growth.",
-    "relevance_score": 2.0
+    "relevance_score": null
   },
   "11d253d8676bd9fb525084839a95759b7e7a4343733d5ea0f0184f98b0c3f6d4": {
     "title": "Tata Crucible Business Quiz 2026",
@@ -291,7 +529,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Reputable sponsor but low prize and hiring signals reduce overall value.",
-    "relevance_score": 1.0
+    "relevance_score": null
   },
   "9f299855db09fb4efe22b3ec551fa70674aa55a5a43d747ef96d76e4cdfab4d7": {
     "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
@@ -305,7 +543,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "AI focus aligns with interests but low sponsor clout and modest prize limit ROI.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "60cadd70a8739b6bc2e2b8f796922b2d6434969fef50399cba8febbaa9283795": {
     "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
@@ -319,7 +557,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "❌",
     "why_relevant": "High prize improves appeal, but sponsor and hiring signals remain weak.",
-    "relevance_score": 6.0
+    "relevance_score": null
   },
   "9cda421277f50867bb777a2c4dfdd6c55416d319e021c07be38ff14858edf81a": {
     "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
@@ -333,7 +571,7 @@
     "easy_winning_potential": 4.5,
     "fos_verdict": "❌",
     "why_relevant": "Relevant ML theme but low sponsor prestige and hiring pathways.",
-    "relevance_score": 9.0
+    "relevance_score": null
   },
   "5cdbff922ee4b78069b1bfc6d6adf0e53a5e4dca9f6712f1c7f4cf1ed2a23382": {
     "title": "UNBound 1.0: 24-Hour Hackathon",
@@ -347,7 +585,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "Primarily a campus event with limited external value.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "7a93c1b5e4cf0adcf3c5ed8a434fd5c8dea6171de33b30671c541e30ce16462d": {
     "title": "UEC BuildFest Hackathon 2027",
@@ -361,7 +599,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "Geographically limited with minimal industry exposure.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "05f67af79ef43bc3a4c304802e4b0a946c6ddb2ae309b7d968e0830791a8df77": {
     "title": "Tata Crucible Campus Quiz 2026",
@@ -375,7 +613,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Business quiz unlikely to boost a technical portfolio.",
-    "relevance_score": 1.0
+    "relevance_score": null
   },
   "b120a68446e1c483ab71287deca50b0ce37c9a76a4309631e28fcbfdae19e8f1": {
     "title": "CodeDreamer Hackathon",
@@ -389,7 +627,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "❌",
     "why_relevant": "Offers pre‑placement offers but low sponsor prestige and limited networking.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "cb1883bb08ad5accdb4cd1f5621e0ae9f99624cf1c7d3bcd77fa20792e07f056": {
     "title": "HackForTomorrow Hackathon",
@@ -403,7 +641,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "❌",
     "why_relevant": "PPO focus aligns with job‑seeking goals, yet sponsor and networking value are low.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "676f80cb029061c38ae05c6fc08d03cdfd1b2991ca5c6b30e49aba7c9c3a1c92": {
     "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
@@ -417,7 +655,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "⚠️",
     "why_relevant": "Large stipends and PPOs provide strong career upside, though sponsor prestige is modest.",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "58965183f85bc06f4eedf64f9f97b6350bc827c88478dd05c5484f74cc81c9c4": {
     "title": "IdeationX 3.0",
@@ -431,7 +669,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "Business‑oriented ideation may not align with core technical skill building.",
-    "relevance_score": 4.5
+    "relevance_score": null
   },
   "a9c2680b810895921e07b0c135ce27c3b4ebc16360bdae70f00b323c3777c3ee": {
     "title": "QuantAI Hackathon",
@@ -445,7 +683,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "❌",
     "why_relevant": "AI/quant focus is niche; modest prize and low hiring prospects.",
-    "relevance_score": 8.5
+    "relevance_score": null
   },
   "31cdc49958d4a01b1352ddb73bc72d97f6ab83336047e360ae7f6fa704415f8c": {
     "title": "Product Management Hackathon",
@@ -459,7 +697,7 @@
     "easy_winning_potential": 6.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 3.0
+    "relevance_score": null
   },
   "841f59343f9a3dffe0213f118c27342c93c9e612a5a747fe50fff98336d53740": {
     "title": "INVERTIX'27",
@@ -473,7 +711,7 @@
     "easy_winning_potential": 7.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "fa07b74eb480e79c7d93b9865cff7f4379f67c07a03e22e0c2d381d3c42889e4": {
     "title": "L’Oréal Brandstorm 2027",
@@ -487,7 +725,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "⚠️",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "4a1aa64cad97ac7224e85cb202f33fe71f5b9942c1fdef54da14ee5cc0b58040": {
     "title": "EY Techathon 7.0",
@@ -501,7 +739,7 @@
     "easy_winning_potential": 4.0,
     "fos_verdict": "⚠️",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "dcdd7c34e33b67e2f4d36407aa5f7ca8788dc282e6c2c767460ae3599f40baf1": {
     "title": "Hero Campus Challenge Season 11 | E-Track",
@@ -515,7 +753,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "b1be3b3b06787345fdc1ab6d896d65f062780e5f236be1c2ce009213be3819bd": {
     "title": "India AI Fest 2027 | AI Hackathon",
@@ -529,7 +767,7 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "",
-    "relevance_score": 5.0
+    "relevance_score": null
   },
   "b8fc1cb63d5c1b4b6779ff3461703ef4fbbbb9721b3b5e4ba04e4f2c97c1c981": {
     "title": "Cosmo Hacks 2026",
@@ -3469,146 +3707,6 @@
     "easy_winning_potential": 5.0,
     "fos_verdict": "❌",
     "why_relevant": "Broad innovation theme but low tangible benefits.",
-    "relevance_score": null
-  },
-  "c5247d17aef3a4470a6ee20e5ed0558a79295a19b7557501254c673f7387b83d": {
-    "title": "Build With AI: Basics",
-    "source": "devpost",
-    "source_type": "global_platform",
-    "link": "https://learn-ai-basics.devpost.com/",
-    "mode": "Online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 3.85,
-    "easy_winning_potential": 8.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Entry-level AI hackathon with low competition, suitable for building foundational skills.",
-    "relevance_score": null
-  },
-  "87984aca009a6e97320067027c82ea9f8e4827cbe19c9f7f36b0853be6abfc13": {
-    "title": "Hackoona Matata",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://apoorv-hackathon.devfolio.co",
-    "mode": "hybrid",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 2.15,
-    "easy_winning_potential": 7.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Low-impact hackathon with no sponsors or significant prize pool.",
-    "relevance_score": null
-  },
-  "5c33b83916e60be4772698139f5f1c83f2377f5c25748e27e8fa67fc0e6aa44d": {
-    "title": "OctaHacks 3.0",
-    "source": "devfolio",
-    "source_type": "global_platform",
-    "link": "https://dsc-ciet-octahacks.devfolio.co",
-    "mode": "online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 3.35,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "DSC-hosted hackathon with moderate community engagement.",
-    "relevance_score": null
-  },
-  "18657f04774621d48544c2190d560a43dbb31c4960b9f82748896c681bb45a78": {
-    "title": "HackUPC",
-    "source": "mlh",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "offline",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 4.0,
-    "easy_winning_potential": 3.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Broad hackathon exposure but low scoring.",
-    "relevance_score": null
-  },
-  "4e25e254cb0f3cdb9c34802fd4204f7fb5d09e356e324ebf666a9fe53d05d0c5": {
-    "title": "The Liar's Chatroom",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "Online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 5.75,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Focused NLP challenge aligns with AI interests.",
-    "relevance_score": null
-  },
-  "8b07c281e0d782e26f9224ceb7e04e5d251e5aba102771dcfd3f01c5a6b3f59e": {
-    "title": "Deepfake ML Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "Online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 5.75,
-    "easy_winning_potential": 5.0,
-    "fos_verdict": "⚠️",
-    "why_relevant": "Deepfake detection aligns with AI security interests.",
-    "relevance_score": null
-  },
-  "97232064c40dc67ae67c6a2d21303ed02bd79b94d27334745d56b75b180d85db": {
-    "title": "Growth Hack Challenge",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "Online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 3.25,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Low overall opportunity value.",
-    "relevance_score": null
-  },
-  "148d982bb5d81a32879d038a098eee1a14eba74ff8a635b1e7838050f7313999": {
-    "title": "Code-e-Manipal 2.0",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 2.5,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Minimal career impact and low prize pool.",
-    "relevance_score": null
-  },
-  "e96005e6ce223457b8b52589c8bbe0290642e2693d56d033dc2e6a271bace831": {
-    "title": "SAARTHI'26",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": null,
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 2.5,
-    "easy_winning_potential": 5.5,
-    "fos_verdict": "❌",
-    "why_relevant": "Low impact on career and networking.",
-    "relevance_score": null
-  },
-  "4c96a2f3563f1bbc94dbdd4c78a992031e13527416b7e35bf695e4de378ac4da": {
-    "title": "Sangyan Hackathon",
-    "source": "unstop",
-    "source_type": "global_platform",
-    "link": null,
-    "mode": "Online",
-    "registration_deadline": null,
-    "date_first_seen": "2026-09-28 16:15:24",
-    "fos_score": 3.05,
-    "easy_winning_potential": 6.0,
-    "fos_verdict": "❌",
-    "why_relevant": "Provides a chance to build an applied AI prototype with academic guidance.",
     "relevance_score": null
   }
 }
